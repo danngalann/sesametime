@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "Sesame Exit Timer",
+    "version": "2.0",
+    "permissions": [
+      "activeTab",
+      "storage"
+    ],
+    "content_scripts": [
+      {
+        "matches": ["https://app.sesametime.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ],
+    "action": {
+      "default_icon": "images/logo.png"
+    },
+    "options_page": "options.html",
+    "icons": {
+      "128": "images/logo.png"
+    }
+  }
+  

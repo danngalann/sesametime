@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sesame Exit Timer - Configuration</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⏰ Sesame Exit Timer Configuration</h1>
+    <p class="description">Configure your target working hours for each day of the week. The extension will calculate when you should clock out based on these settings.</p>
+    
+    <div class="presets">
+      <h2>Quick Presets</h2>
+      <div class="preset-buttons">
+        <button class="preset-btn" data-preset="standard">
+          8 cada día
+        </button>
+        <button class="preset-btn" data-preset="early-friday-even">
+          Media hora más
+        </button>
+        <button class="preset-btn" data-preset="early-friday-remote">
+          Una hora más los remotos
+        </button>
+      </div>
+    </div>
+
+    <form id="config-form">
+      <div class="days-grid">
+        <div class="day-input">
+          <label for="monday">Monday</label>
+          <input type="number" id="monday" name="monday" min="0" max="24" step="0.5" value="8" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="tuesday">Tuesday</label>
+          <input type="number" id="tuesday" name="tuesday" min="0" max="24" step="0.5" value="8" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="wednesday">Wednesday</label>
+          <input type="number" id="wednesday" name="wednesday" min="0" max="24" step="0.5" value="8" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="thursday">Thursday</label>
+          <input type="number" id="thursday" name="thursday" min="0" max="24" step="0.5" value="8" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="friday">Friday</label>
+          <input type="number" id="friday" name="friday" min="0" max="24" step="0.5" value="8" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="saturday">Saturday</label>
+          <input type="number" id="saturday" name="saturday" min="0" max="24" step="0.5" value="0" required>
+          <span class="unit">hours</span>
+        </div>
+        
+        <div class="day-input">
+          <label for="sunday">Sunday</label>
+          <input type="number" id="sunday" name="sunday" min="0" max="24" step="0.5" value="0" required>
+          <span class="unit">hours</span>
+        </div>
+      </div>
+
+      <div class="weekly-total">
+        <strong>Weekly Total:</strong> <span id="weekly-total">40</span> hours
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="save-btn">Save Configuration</button>
+        <button type="button" class="reset-btn">Reset to Default</button>
+      </div>
+
+      <div class="status-message" id="status-message"></div>
+    </form>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
